@@ -1,0 +1,13 @@
+# IDE
+/.idea
+
+# Eviroment
+#.env
+
+# Docker config
+docker-compose.yml
+docker/
+
+# MAC OS
+DS_Store
+.DS_Store
